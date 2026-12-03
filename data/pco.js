@@ -3,7 +3,7 @@
 window.ROC = window.ROC || {};
 
 ROC.pco = {
-  "updated": "2026-12-02T12:23:39+00:00",
+  "updated": "2026-12-03T15:48:26+00:00",
   "plan": {
     "id": "92663973",
     "dates": "December 3 & 6, 2026",
@@ -57,7 +57,7 @@ ROC.pco = {
         {
           "position": "1st Service",
           "name": "Lisa B.",
-          "status": "pending",
+          "status": "confirmed",
           "team": "Stage Crew"
         },
         {
