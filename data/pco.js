@@ -3,35 +3,35 @@
 window.ROC = window.ROC || {};
 
 ROC.pco = {
-  "updated": "2026-12-05T21:50:25+00:00",
+  "updated": "2026-12-06T21:13:52+00:00",
   "plan": {
-    "id": "92663973",
-    "dates": "December 3 & 6, 2026",
+    "id": "92663974",
+    "dates": "December 10 & 13, 2026",
     "title": null,
     "series": "Christmas At The Movies",
     "times": [
       {
-        "startsAt": "2026-12-03T23:45:00Z",
+        "startsAt": "2026-12-10T23:45:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-06T13:30:00Z",
+        "startsAt": "2026-12-13T13:30:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-06T14:45:00Z",
+        "startsAt": "2026-12-13T14:45:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-06T16:00:00Z",
+        "startsAt": "2026-12-13T16:00:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-06T17:15:00Z",
+        "startsAt": "2026-12-13T17:15:00Z",
         "name": null
       }
     ],
-    "url": "https://services.planningcenteronline.com/plans/92663973"
+    "url": "https://services.planningcenteronline.com/plans/92663974"
   },
   "groups": [
     {
@@ -39,14 +39,14 @@ ROC.pco = {
       "members": [
         {
           "position": "FOH Engineer",
-          "name": "Nate B.",
+          "name": "David G.",
           "status": "confirmed",
           "team": "Audio Team"
         },
         {
           "position": "Stream Engineer",
-          "name": "Tyler W.",
-          "status": "confirmed",
+          "name": "Jacob G.",
+          "status": "pending",
           "team": "Audio Team"
         }
       ]
@@ -56,14 +56,14 @@ ROC.pco = {
       "members": [
         {
           "position": "1st Service",
-          "name": "Lisa B.",
+          "name": "Dave C.",
           "status": "confirmed",
           "team": "Stage Crew"
         },
         {
           "position": "2nd Service",
-          "name": "Dan B.",
-          "status": "pending",
+          "name": "Caleb R.",
+          "status": "confirmed",
           "team": "Stage Crew"
         },
         {
@@ -86,31 +86,31 @@ ROC.pco = {
         },
         {
           "position": "Director",
-          "name": "Logan B.",
+          "name": "Brittany C.",
           "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Fixed Camera",
-          "name": "Ashley K.",
+          "name": "Abigal B.",
           "status": "pending",
           "team": "Production Team"
         },
         {
           "position": "Fixed Camera",
-          "name": "Frank S.",
-          "status": "pending",
-          "team": "Production Team"
-        },
-        {
-          "position": "Fixed Camera",
-          "name": "Nicholas P.",
+          "name": "Niasha H.",
           "status": "confirmed",
+          "team": "Production Team"
+        },
+        {
+          "position": "Fixed Camera",
+          "name": "",
+          "status": "open",
           "team": "Production Team"
         },
         {
           "position": "Graphics",
-          "name": "Wyatt B.",
+          "name": "Will D.",
           "status": "confirmed",
           "team": "Production Team"
         },
@@ -128,38 +128,20 @@ ROC.pco = {
         },
         {
           "position": "Producer",
-          "name": "Melissa K.",
+          "name": "Bella G.",
           "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Roaming Camera",
-          "name": "Mackenzie B.",
+          "name": "Rachel R.",
           "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Roaming Camera",
-          "name": "Zach B.",
+          "name": "Ryan D.",
           "status": "confirmed",
-          "team": "Production Team"
-        },
-        {
-          "position": "Training",
-          "name": "Sam L.",
-          "status": "confirmed",
-          "team": "Production Team"
-        },
-        {
-          "position": "Training",
-          "name": "Stephanie S.",
-          "status": "confirmed",
-          "team": "Production Team"
-        },
-        {
-          "position": "Training",
-          "name": "",
-          "status": "open",
           "team": "Production Team"
         }
       ]
@@ -169,13 +151,13 @@ ROC.pco = {
       "members": [
         {
           "position": "Bass Guitar",
-          "name": "Javier F.",
+          "name": "Amanda H.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Drums",
-          "name": "Javi T.",
+          "name": "Jake D.",
           "status": "confirmed",
           "team": "Music Team"
         },
@@ -187,44 +169,32 @@ ROC.pco = {
         },
         {
           "position": "Lead Electric Guitar",
-          "name": "Nate M.",
+          "name": "Chris S.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 1",
-          "name": "Eddie R.",
+          "name": "Brittany M.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 2",
-          "name": "Selina R.",
+          "name": "Natasha H.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 3",
-          "name": "Lindsey M.",
+          "name": "Joey R.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 4",
-          "name": "Eliza P.",
+          "name": "Isabella V.",
           "status": "confirmed",
-          "team": "Music Team"
-        },
-        {
-          "position": "Vocal 5",
-          "name": "David B.",
-          "status": "confirmed",
-          "team": "Music Team"
-        },
-        {
-          "position": "Vocal 6",
-          "name": "",
-          "status": "open",
           "team": "Music Team"
         }
       ]
