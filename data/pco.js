@@ -3,7 +3,7 @@
 window.ROC = window.ROC || {};
 
 ROC.pco = {
-  "updated": "2026-12-06T21:45:19+00:00",
+  "updated": "2026-12-08T02:54:59+00:00",
   "plan": {
     "id": "92663974",
     "dates": "December 10 & 13, 2026",
@@ -187,7 +187,7 @@ ROC.pco = {
         },
         {
           "position": "Vocal 3",
-          "name": "Joey R.",
+          "name": "Connor M.",
           "status": "confirmed",
           "team": "Music Team"
         },
