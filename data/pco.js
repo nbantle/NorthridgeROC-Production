@@ -3,35 +3,35 @@
 window.ROC = window.ROC || {};
 
 ROC.pco = {
-  "updated": "2026-12-13T05:34:52+00:00",
+  "updated": "2026-12-14T04:20:56+00:00",
   "plan": {
-    "id": "92663974",
-    "dates": "December 10 & 13, 2026",
+    "id": "92663975",
+    "dates": "December 17 & 20, 2026",
     "title": null,
     "series": "Christmas At The Movies",
     "times": [
       {
-        "startsAt": "2026-12-10T23:45:00Z",
+        "startsAt": "2026-12-17T23:45:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-13T13:30:00Z",
+        "startsAt": "2026-12-20T13:30:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-13T14:45:00Z",
+        "startsAt": "2026-12-20T14:45:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-13T16:00:00Z",
+        "startsAt": "2026-12-20T16:00:00Z",
         "name": null
       },
       {
-        "startsAt": "2026-12-13T17:15:00Z",
+        "startsAt": "2026-12-20T17:15:00Z",
         "name": null
       }
     ],
-    "url": "https://services.planningcenteronline.com/plans/92663974"
+    "url": "https://services.planningcenteronline.com/plans/92663975"
   },
   "groups": [
     {
@@ -39,14 +39,14 @@ ROC.pco = {
       "members": [
         {
           "position": "FOH Engineer",
-          "name": "David G.",
+          "name": "Aaron M.",
           "status": "confirmed",
           "team": "Audio Team"
         },
         {
           "position": "Stream Engineer",
-          "name": "Jacob G.",
-          "status": "pending",
+          "name": "Danny A.",
+          "status": "confirmed",
           "team": "Audio Team"
         }
       ]
@@ -56,13 +56,13 @@ ROC.pco = {
       "members": [
         {
           "position": "1st Service",
-          "name": "Dave C.",
+          "name": "Lisa B.",
           "status": "confirmed",
           "team": "Stage Crew"
         },
         {
           "position": "2nd Service",
-          "name": "Caleb R.",
+          "name": "Kim S.",
           "status": "confirmed",
           "team": "Stage Crew"
         },
@@ -91,26 +91,38 @@ ROC.pco = {
           "team": "Production Team"
         },
         {
+          "position": "Director",
+          "name": "Sam L.",
+          "status": "confirmed",
+          "team": "Production Team"
+        },
+        {
           "position": "Fixed Camera",
-          "name": "Abigal B.",
+          "name": "Axel P.",
           "status": "pending",
           "team": "Production Team"
         },
         {
           "position": "Fixed Camera",
-          "name": "Ashley K.",
-          "status": "pending",
+          "name": "Jeff D.",
+          "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Fixed Camera",
-          "name": "Niasha H.",
+          "name": "Josh C.",
+          "status": "confirmed",
+          "team": "Production Team"
+        },
+        {
+          "position": "Fixed Camera",
+          "name": "Julia C.",
           "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Graphics",
-          "name": "Will D.",
+          "name": "Onix R.",
           "status": "confirmed",
           "team": "Production Team"
         },
@@ -128,19 +140,19 @@ ROC.pco = {
         },
         {
           "position": "Producer",
-          "name": "Bella G.",
+          "name": "Alexis D.",
           "status": "confirmed",
           "team": "Production Team"
         },
         {
           "position": "Roaming Camera",
-          "name": "Rachel R.",
-          "status": "confirmed",
+          "name": "Caleb P.",
+          "status": "pending",
           "team": "Production Team"
         },
         {
           "position": "Roaming Camera",
-          "name": "Ryan D.",
+          "name": "Matt D.",
           "status": "confirmed",
           "team": "Production Team"
         }
@@ -150,14 +162,20 @@ ROC.pco = {
       "name": "Music",
       "members": [
         {
+          "position": "Acoustic Guitar",
+          "name": "Ben L.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
           "position": "Bass Guitar",
-          "name": "Amanda H.",
+          "name": "David T.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Drums",
-          "name": "Jake D.",
+          "name": "Sterling N.",
           "status": "confirmed",
           "team": "Music Team"
         },
@@ -181,20 +199,211 @@ ROC.pco = {
         },
         {
           "position": "Vocal 2",
-          "name": "Natasha H.",
+          "name": "Ismael S.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 3",
-          "name": "Connor M.",
+          "name": "Melanie R.",
           "status": "confirmed",
           "team": "Music Team"
         },
         {
           "position": "Vocal 4",
-          "name": "Isabella V.",
+          "name": "Rachael D.",
           "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Vocal 5",
+          "name": "Erin C.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Vocal 6",
+          "name": "Bruce B.",
+          "status": "confirmed",
+          "team": "Music Team"
+        }
+      ]
+    },
+    {
+      "name": "Choir",
+      "members": [
+        {
+          "position": "Choir",
+          "name": "Abbey R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "David B.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Eli L.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Elijah H.",
+          "status": "pending",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Ellie R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Joelle K.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Joey R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Kim G.",
+          "status": "pending",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Leilany V.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Matthew P.",
+          "status": "pending",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Nadiyah R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Rianna H.",
+          "status": "pending",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Shawn B.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Tiffany D.",
+          "status": "pending",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "Yaleni R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "✨Oliviyah R.",
+          "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
           "team": "Music Team"
         }
       ]
