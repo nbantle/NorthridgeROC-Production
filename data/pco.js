@@ -3,7 +3,7 @@
 window.ROC = window.ROC || {};
 
 ROC.pco = {
-  "updated": "2026-12-19T17:32:49+00:00",
+  "updated": "2026-12-19T18:13:22+00:00",
   "plan": {
     "id": "92663975",
     "dates": "December 17 & 20, 2026",
@@ -294,12 +294,6 @@ ROC.pco = {
         },
         {
           "position": "Choir",
-          "name": "Rianna H.",
-          "status": "pending",
-          "team": "Music Team"
-        },
-        {
-          "position": "Choir",
           "name": "Shawn B.",
           "status": "confirmed",
           "team": "Music Team"
@@ -320,6 +314,12 @@ ROC.pco = {
           "position": "Choir",
           "name": "✨Oliviyah R.",
           "status": "confirmed",
+          "team": "Music Team"
+        },
+        {
+          "position": "Choir",
+          "name": "",
+          "status": "open",
           "team": "Music Team"
         },
         {
